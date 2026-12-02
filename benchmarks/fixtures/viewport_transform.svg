@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="98" viewBox="-12 6 80 64" preserveAspectRatio="xMidYMid meet">
+  <g transform="translate(4 15) rotate(16 15 12)">
+    <rect x="0" y="0" width="32" height="25" fill="#246c92"/>
+    <path transform="scale(1.4 0.7)" d="M4 8L17 4 21 28 7 30Z" fill="#f3af5b" stroke="#532434" stroke-width="2"/>
+  </g>
+  <g transform="matrix(1,.12,-.22,1,6,1)" fill="#3e6560">
+    <path d="M10 51L16 44H44V53L35 59H10Z"/>
+  </g>
+</svg>

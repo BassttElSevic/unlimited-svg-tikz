@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 140">
+  <defs>
+    <linearGradient id="sky" x1=".1" y1=".82" x2=".84" y2=".24" gradientTransform="rotate(9 .5 .5)">
+      <stop offset=".08" stop-color="#e3c13b"/>
+      <stop offset=".49" stop-color="#e05e69"/>
+      <stop offset=".92" stop-color="#493b9d"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".46" cy=".54" fx=".32" fy=".42" r=".47">
+      <stop stop-color="#fffde1"/>
+      <stop offset=".4" stop-color="#d66421" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#223c49" stop-opacity=".1"/>
+    </radialGradient>
+    <linearGradient id="shared" href="#sky" gradientUnits="userSpaceOnUse"
+                    x1="0" x2="76" y1="12" y2="96" gradientTransform="translate(12 -3)"/>
+  </defs>
+  <rect x="3" y="4" width="224" height="132" fill="#c5dec8"/>
+  <rect x="9" y="10" width="96" height="73" rx="12" fill="url(#sky)"/>
+  <ellipse cx="167" cy="60" rx="54" ry="46" fill="url(#orb)"/>
+  <path d="M16 122 C30 68 68 82 107 120 Z" fill="url(#shared)" transform="translate(3 2)"/>
+  <path d="M143 113h71v17h-71z M157 116h43v10h-43z" fill-rule="evenodd" fill="url(#sky)"/>
+</svg>

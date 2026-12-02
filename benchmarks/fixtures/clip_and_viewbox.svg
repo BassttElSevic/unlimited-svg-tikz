@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="104" viewBox="0 0 132 72" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <clipPath id="port">
+      <path d="M12 34Q25 4 51 9L87 16Q108 19 118 43Q91 68 65 68L24 58Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#port)">
+    <rect width="132" height="72" fill="#538d9f"/>
+    <g transform="rotate(21 66 36)" fill="#efb562">
+      <rect x="20" y="-20" width="11" height="100"/>
+      <rect x="52" y="-20" width="11" height="100"/>
+      <rect x="84" y="-20" width="11" height="100"/>
+    </g>
+  </g>
+</svg>

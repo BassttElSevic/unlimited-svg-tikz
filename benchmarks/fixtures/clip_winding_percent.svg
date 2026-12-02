@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="100" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="ring" transform="rotate(8 40 40)" clip-rule="evenodd">
+      <path d="M4 4H84V84H4Z M20 20H68V68H20Z"/>
+    </clipPath>
+  </defs>
+  <rect width="50%" height="100%" fill="#1c7a83"/>
+  <g clip-path="url(#ring)"><rect width="100" height="100" fill="#de6c4c"/></g>
+  <svg x="15" y="32" width="50" height="20" viewBox="0 0 20 20" preserveAspectRatio="xMaxYMin meet">
+    <circle r="25%" cx="30%" cy="50%" fill="#7daa2d"/>
+  </svg>
+</svg>

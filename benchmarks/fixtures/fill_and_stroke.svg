@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="100">
+  <path fill="#273750" fill-rule="evenodd" d="M4 6h72v87H4z M14 21h53v56H14z M25 35h30v26H25z"/>
+  <g fill="none" stroke="#9a412c" stroke-width="5" stroke-linecap="round">
+    <path d="M89 13h66" stroke-dasharray="5 9"/>
+    <path d="M89 37h66" stroke-dasharray="9 2 3" stroke-dashoffset="5"/>
+    <path d="M90 88l17-34 14 30 26-33" stroke-linejoin="bevel" />
+  </g>
+</svg>

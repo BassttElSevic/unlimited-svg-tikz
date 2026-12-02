@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180" height="96">
+  <defs>
+    <g id="tile"><rect x="0" y="0" width="42" height="46" rx="7"/><circle cx="34" cy="24" r="14"/></g>
+  </defs>
+  <rect x="12" y="12" width="146" height="64" fill="#cbdbe4"/>
+  <g opacity="0.64">
+    <use xlink:href="#tile" x="20" y="18" fill="#7a2348"/>
+    <use xlink:href="#tile" x="49" y="32" fill="#175d5b"/>
+  </g>
+  <use xlink:href="#tile" x="113" y="23" fill="#c2702c" fill-opacity="0.6"/>
+</svg>
